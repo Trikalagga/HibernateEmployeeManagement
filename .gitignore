@@ -1,0 +1,11 @@
+
+# Ignore actual Hibernate configuration containing credentials
+src/main/resources/hibernate.cfg.xml
+
+# Ignore compiled Java files
+target/
+
+# Ignore Eclipse workspace settings
+.settings/
+.classpath
+.project
